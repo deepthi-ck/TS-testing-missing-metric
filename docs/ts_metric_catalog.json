@@ -1,5 +1,5 @@
 {
-  "count": 103,
+  "count": 99,
   "metrics": [
     {
       "l2": "Structural Analysis",
@@ -327,38 +327,6 @@
       "l4": "License Compliance Testing",
       "l5": "Legal Risk Validation",
       "ts": "OSS Review Toolkit (cdxgen license proxy -- ORT not installed)",
-      "emitted": "No"
-    },
-    {
-      "l2": "Security White-box Testing",
-      "l3": "Dependency Risk (SCA)",
-      "l4": "Supply Chain Security Analysis",
-      "l5": "Trust Integrity Verification",
-      "ts": "OSV-Scanner (OSV REST API v1: POST https://api.osv.dev/v1/querybatch)",
-      "emitted": "No"
-    },
-    {
-      "l2": "Security White-box Testing",
-      "l3": "Dependency Risk (SCA)",
-      "l4": "Dependency Health Monitoring",
-      "l5": "Community Vitality Tracking",
-      "ts": "GitHub API (/repos/nestjs/nest + /releases/latest) + npm downloads API",
-      "emitted": "No"
-    },
-    {
-      "l2": "Security White-box Testing",
-      "l3": "Dependency Risk (SCA)",
-      "l4": "Risk Prioritization",
-      "l5": "Mitigation Effort Ranking",
-      "ts": "Grype v0.110.0",
-      "emitted": "No"
-    },
-    {
-      "l2": "Security White-box Testing",
-      "l3": "Dependency Risk (SCA)",
-      "l4": "Continuous Dependency Monitoring",
-      "l5": "Real-Time Alerting",
-      "ts": "Dependabot (GitHub Security Advisories API: GET /repos/nestjs/nest/security-advisories)",
       "emitted": "No"
     },
     {
@@ -825,5 +793,11 @@
       "ts": "pydriller",
       "emitted": "No"
     }
+  ],
+  "omitted": [
+    "Community Vitality Tracking",
+    "Mitigation Effort Ranking",
+    "Real-Time Alerting",
+    "Trust Integrity Verification"
   ]
 }

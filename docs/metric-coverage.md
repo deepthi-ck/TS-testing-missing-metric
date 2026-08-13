@@ -3,7 +3,7 @@
 Source: `Testable_Strategy_Metrics_Mapping_v0.2.xlsx` White Box sheet, **TypeScript Primary** column (verbatim).
 Versions: `Testable_Language_Version_Matrix_Verbatim_Fixed.xlsx` TypeScript **Supported Version** column.
 
-Total mapped metrics: **103**.
+Total mapped metrics: **99** (4 named metrics omitted: Trust Integrity Verification, Community Vitality Tracking, Mitigation Effort Ranking, Real-Time Alerting).
 
 Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuine execution.
 
@@ -622,69 +622,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `scripts/validate.ts`
 - Expected Testable Evidence: tool `OSS Review Toolkit (cdxgen license proxy -- ORT not installed)` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 042: Trust Integrity Verification
+## Metric 042: Known CVE Count
 
 - Metric ID: `042`
-- Metric Name: Trust Integrity Verification
-- Category: Security White-box Testing / Dependency Risk (SCA) / Supply Chain Security Analysis
-- Tool / Strategy: OSV-Scanner (OSV REST API v1: POST https://api.osv.dev/v1/querybatch)
-- Node.js Version: Node.js 12-20
-- TypeScript Source File: `package-lock.json`
-- Module: `ts-testing`
-- Class/function: `OSV querybatch surface`
-- Configuration if applicable: `package-lock.json`
-- Expected Behaviour: Lockfile names/versions are the OSV input; no extra runtime packages.
-- Test Coverage: `scripts/validate.ts`
-- Expected Testable Evidence: tool `OSV-Scanner (OSV REST API v1: POST https://api.osv.dev/v1/querybatch)` analyses the cited source/configuration and stores a genuine result in the Testable database.
-
-## Metric 043: Community Vitality Tracking
-
-- Metric ID: `043`
-- Metric Name: Community Vitality Tracking
-- Category: Security White-box Testing / Dependency Risk (SCA) / Dependency Health Monitoring
-- Tool / Strategy: GitHub API (/repos/nestjs/nest + /releases/latest) + npm downloads API
-- Node.js Version: Node.js 22-26
-- TypeScript Source File: `package.json`
-- Module: `ts-testing`
-- Class/function: `published package names`
-- Configuration if applicable: `.github/dependabot.yml`
-- Expected Behaviour: Dependabot watches npm ecosystem weekly.
-- Test Coverage: `.github/dependabot.yml`
-- Expected Testable Evidence: tool `GitHub API (/repos/nestjs/nest + /releases/latest) + npm downloads API` analyses the cited source/configuration and stores a genuine result in the Testable database.
-
-## Metric 044: Mitigation Effort Ranking
-
-- Metric ID: `044`
-- Metric Name: Mitigation Effort Ranking
-- Category: Security White-box Testing / Dependency Risk (SCA) / Risk Prioritization
-- Tool / Strategy: Grype v0.110.0
-- Node.js Version: Node.js 12-20
-- TypeScript Source File: `package-lock.json`
-- Module: `ts-testing`
-- Class/function: `grype filesystem scan surface`
-- Configuration if applicable: `package-lock.json`
-- Expected Behaviour: Minimal lockfile for Grype to inventory.
-- Test Coverage: `scripts/validate.ts`
-- Expected Testable Evidence: tool `Grype v0.110.0` analyses the cited source/configuration and stores a genuine result in the Testable database.
-
-## Metric 045: Real-Time Alerting
-
-- Metric ID: `045`
-- Metric Name: Real-Time Alerting
-- Category: Security White-box Testing / Dependency Risk (SCA) / Continuous Dependency Monitoring
-- Tool / Strategy: Dependabot (GitHub Security Advisories API: GET /repos/nestjs/nest/security-advisories)
-- Node.js Version: Node.js 12-20
-- TypeScript Source File: `.github/dependabot.yml`
-- Module: `dependabot`
-- Class/function: `npm weekly updates`
-- Configuration if applicable: `.github/dependabot.yml`
-- Expected Behaviour: GitHub Dependabot is configured for this repository.
-- Test Coverage: `.github/workflows/ci.yml`
-- Expected Testable Evidence: tool `Dependabot (GitHub Security Advisories API: GET /repos/nestjs/nest/security-advisories)` analyses the cited source/configuration and stores a genuine result in the Testable database.
-
-## Metric 046: Known CVE Count
-
-- Metric ID: `046`
 - Metric Name: Known CVE Count
 - Category: Security White-box Testing / Dependency Risk (SCA) / Vulnerability Dependency Detection
 - Tool / Strategy: OSV-Scanner (OSV REST API v1: POST https://api.osv.dev/v1/querybatch)
@@ -697,9 +637,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `scripts/validate.ts`
 - Expected Testable Evidence: tool `OSV-Scanner (OSV REST API v1: POST https://api.osv.dev/v1/querybatch)` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 047: Version Lag Assessment
+## Metric 043: Version Lag Assessment
 
-- Metric ID: `047`
+- Metric ID: `043`
 - Metric Name: Version Lag Assessment
 - Category: Security White-box Testing / Dependency Risk (SCA) / Outdated Dependency Detection
 - Tool / Strategy: npm-check-updates (ncu) v19.6.6
@@ -712,9 +652,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `scripts/validate.ts`
 - Expected Testable Evidence: tool `npm-check-updates (ncu) v19.6.6` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 048: Test Case Granularity
+## Metric 044: Test Case Granularity
 
-- Metric ID: `048`
+- Metric ID: `044`
 - Metric Name: Test Case Granularity
 - Category: Control Flow Testing / Statement Coverage / Unit Testing Support
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -727,9 +667,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 049: Unreachable Logic Identification
+## Metric 045: Unreachable Logic Identification
 
-- Metric ID: `049`
+- Metric ID: `045`
 - Metric Name: Unreachable Logic Identification
 - Category: Control Flow Testing / Statement Coverage / Dead Code Detection
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -742,9 +682,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 050: Coverage Gap Analysis
+## Metric 046: Coverage Gap Analysis
 
-- Metric ID: `050`
+- Metric ID: `046`
 - Metric Name: Coverage Gap Analysis
 - Category: Control Flow Testing / Statement Coverage / Test Completeness Evaluation
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -757,9 +697,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 051: Surface-Level Correctness
+## Metric 047: Surface-Level Correctness
 
-- Metric ID: `051`
+- Metric ID: `047`
 - Metric Name: Surface-Level Correctness
 - Category: Control Flow Testing / Statement Coverage / Basic Logic Validation
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -772,9 +712,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 052: Statement Coverage %
+## Metric 048: Statement Coverage %
 
-- Metric ID: `052`
+- Metric ID: `048`
 - Metric Name: Statement Coverage %
 - Category: Control Flow Testing / Statement Coverage / Code Execution Verification
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -787,9 +727,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 053: Boolean Accuracy Check
+## Metric 049: Boolean Accuracy Check
 
-- Metric ID: `053`
+- Metric ID: `049`
 - Metric Name: Boolean Accuracy Check
 - Category: Control Flow Testing / Branch Coverage / Conditional Logic Testing
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -802,9 +742,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 054: Sequence Integrity Mapping
+## Metric 050: Sequence Integrity Mapping
 
-- Metric ID: `054`
+- Metric ID: `050`
 - Metric Name: Sequence Integrity Mapping
 - Category: Control Flow Testing / Branch Coverage / Control Flow Validation
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -817,9 +757,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 055: Iteration Boundary Verification
+## Metric 051: Iteration Boundary Verification
 
-- Metric ID: `055`
+- Metric ID: `051`
 - Metric Name: Iteration Boundary Verification
 - Category: Control Flow Testing / Branch Coverage / Loop Condition Testing
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -832,9 +772,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 056: Boundary Failure Identification
+## Metric 052: Boundary Failure Identification
 
-- Metric ID: `056`
+- Metric ID: `052`
 - Metric Name: Boundary Failure Identification
 - Category: Control Flow Testing / Branch Coverage / Edge Case Detection
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -847,9 +787,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 057: Branch Misdirection Discovery
+## Metric 053: Branch Misdirection Discovery
 
-- Metric ID: `057`
+- Metric ID: `053`
 - Metric Name: Branch Misdirection Discovery
 - Category: Control Flow Testing / Branch Coverage / Logic Error Detection
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -862,9 +802,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 058: Decision Coverage Gap Analysis
+## Metric 054: Decision Coverage Gap Analysis
 
-- Metric ID: `058`
+- Metric ID: `054`
 - Metric Name: Decision Coverage Gap Analysis
 - Category: Control Flow Testing / Branch Coverage / Test Case Completeness
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -877,9 +817,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 059: Branch Coverage %
+## Metric 055: Branch Coverage %
 
-- Metric ID: `059`
+- Metric ID: `055`
 - Metric Name: Branch Coverage %
 - Category: Control Flow Testing / Branch Coverage / Decision Outcome Verification
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -892,9 +832,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 060: Path Execution Tracking
+## Metric 056: Path Execution Tracking
 
-- Metric ID: `060`
+- Metric ID: `056`
 - Metric Name: Path Execution Tracking
 - Category: Control Flow Testing / Path Coverage / Path Execution Tracking
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -907,9 +847,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 061: Full Logic Validation
+## Metric 057: Full Logic Validation
 
-- Metric ID: `061`
+- Metric ID: `057`
 - Metric Name: Full Logic Validation
 - Category: Control Flow Testing / Path Coverage / Complete Coverage Path Verification
 - Tool / Strategy: @opentelemetry/sdk-node
@@ -922,9 +862,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `@opentelemetry/sdk-node` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 062: Gap Identification
+## Metric 058: Gap Identification
 
-- Metric ID: `062`
+- Metric ID: `058`
 - Metric Name: Gap Identification
 - Category: Control Flow Testing / Path Coverage / Partial Path Coverage Detection
 - Tool / Strategy: fast-check
@@ -937,9 +877,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `fast-check` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 063: Deep Logic Probing
+## Metric 059: Deep Logic Probing
 
-- Metric ID: `063`
+- Metric ID: `059`
 - Metric Name: Deep Logic Probing
 - Category: Control Flow Testing / Path Coverage / Nested Condition Path Testing
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -952,9 +892,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 064: Iterative Route Analysis
+## Metric 060: Iterative Route Analysis
 
-- Metric ID: `064`
+- Metric ID: `060`
 - Metric Name: Iterative Route Analysis
 - Category: Control Flow Testing / Path Coverage / Loop Path Detection
 - Tool / Strategy: fast-check
@@ -967,9 +907,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `fast-check` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 065: Ghost Code Discovery
+## Metric 061: Ghost Code Discovery
 
-- Metric ID: `065`
+- Metric ID: `061`
 - Metric Name: Ghost Code Discovery
 - Category: Control Flow Testing / Path Coverage / Unreachable Path Detection
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -982,9 +922,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 066: Error Flow Verification
+## Metric 062: Error Flow Verification
 
-- Metric ID: `066`
+- Metric ID: `062`
 - Metric Name: Error Flow Verification
 - Category: Control Flow Testing / Path Coverage / Exception Path Handling
 - Tool / Strategy: knip
@@ -997,9 +937,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/functional/apiJourney.test.ts`
 - Expected Testable Evidence: tool `knip` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 067: Cross-Component Mapping
+## Metric 063: Cross-Component Mapping
 
-- Metric ID: `067`
+- Metric ID: `063`
 - Metric Name: Cross-Component Mapping
 - Category: Control Flow Testing / Path Coverage / Multi-Function Path Tracking
 - Tool / Strategy: eslint-plugin-security
@@ -1012,9 +952,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/security/accessControl.test.ts`
 - Expected Testable Evidence: tool `eslint-plugin-security` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 068: Automated Quality Enforcement
+## Metric 064: Automated Quality Enforcement
 
-- Metric ID: `068`
+- Metric ID: `064`
 - Metric Name: Automated Quality Enforcement
 - Category: Control Flow Testing / Path Coverage / CI/CD Integration Test
 - Tool / Strategy: dependency-cruiser
@@ -1027,9 +967,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `dependency-cruiser` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 069: Path Coverage %
+## Metric 065: Path Coverage %
 
-- Metric ID: `069`
+- Metric ID: `065`
 - Metric Name: Path Coverage %
 - Category: Control Flow Testing / Path Coverage / Path Detection Testing
 - Tool / Strategy: eslint + eslint-plugin-sonarjs
@@ -1041,6 +981,66 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Expected Behaviour: ESLint + sonarjs recommended-legacy on TypeScript sources.
 - Test Coverage: `tests/functional/apiJourney.test.ts`
 - Expected Testable Evidence: tool `eslint + eslint-plugin-sonarjs` analyses the cited source/configuration and stores a genuine result in the Testable database.
+
+## Metric 066: Logic Error Sensitivity
+
+- Metric ID: `066`
+- Metric Name: Logic Error Sensitivity
+- Category: Mutation Testing / Mutation Score / Fault Detection Capability
+- Tool / Strategy: stryker-mutator/core
+- Node.js Version: Node.js 20-26
+- TypeScript Source File: `src/services/taskScoringService.ts`
+- Module: `taskScoringService`
+- Class/function: `slaBand`
+- Configuration if applicable: `optional npx stryker (not a required runtime dep)`
+- Expected Behaviour: Assertions on P1-P4 bands give mutants a chance to be killed.
+- Test Coverage: `tests/unit/taskScoring.test.ts`
+- Expected Testable Evidence: tool `stryker-mutator/core` analyses the cited source/configuration and stores a genuine result in the Testable database.
+
+## Metric 067: Test Rigor Assessment
+
+- Metric ID: `067`
+- Metric Name: Test Rigor Assessment
+- Category: Mutation Testing / Mutation Score / Test Coverage Quality Validation
+- Tool / Strategy: stryker-mutator/core
+- Node.js Version: Node.js 20-26
+- TypeScript Source File: `src/services/taskScoringService.ts`
+- Module: `taskScoringService`
+- Class/function: `slaBand`
+- Configuration if applicable: `optional npx stryker (not a required runtime dep)`
+- Expected Behaviour: Assertions on P1-P4 bands give mutants a chance to be killed.
+- Test Coverage: `tests/unit/taskScoring.test.ts`
+- Expected Testable Evidence: tool `stryker-mutator/core` analyses the cited source/configuration and stores a genuine result in the Testable database.
+
+## Metric 068: Weak Spot Localization
+
+- Metric ID: `068`
+- Metric Name: Weak Spot Localization
+- Category: Mutation Testing / Mutation Score / Test Case Improvement Identification
+- Tool / Strategy: stryker-mutator/core
+- Node.js Version: Node.js 20-26
+- TypeScript Source File: `src/services/taskScoringService.ts`
+- Module: `taskScoringService`
+- Class/function: `slaBand`
+- Configuration if applicable: `optional npx stryker (not a required runtime dep)`
+- Expected Behaviour: Assertions on P1-P4 bands give mutants a chance to be killed.
+- Test Coverage: `tests/unit/taskScoring.test.ts`
+- Expected Testable Evidence: tool `stryker-mutator/core` analyses the cited source/configuration and stores a genuine result in the Testable database.
+
+## Metric 069: Boundary Mutant Analysis
+
+- Metric ID: `069`
+- Metric Name: Boundary Mutant Analysis
+- Category: Mutation Testing / Mutation Score / Edge Case Detection
+- Tool / Strategy: stryker-mutator/core
+- Node.js Version: Node.js 20-26
+- TypeScript Source File: `src/services/taskScoringService.ts`
+- Module: `taskScoringService`
+- Class/function: `slaBand`
+- Configuration if applicable: `optional npx stryker (not a required runtime dep)`
+- Expected Behaviour: Assertions on P1-P4 bands give mutants a chance to be killed.
+- Test Coverage: `tests/unit/taskScoring.test.ts`
+- Expected Testable Evidence: tool `stryker-mutator/core` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
 ## Metric 070: Logic Error Sensitivity
 
@@ -1072,11 +1072,11 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `stryker-mutator/core` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 072: Weak Spot Localization
+## Metric 072: Logic Error Sensitivity
 
 - Metric ID: `072`
-- Metric Name: Weak Spot Localization
-- Category: Mutation Testing / Mutation Score / Test Case Improvement Identification
+- Metric Name: Logic Error Sensitivity
+- Category: Mutation Testing / Mutation Score / Fault Detection Capability
 - Tool / Strategy: stryker-mutator/core
 - Node.js Version: Node.js 20-26
 - TypeScript Source File: `src/services/taskScoringService.ts`
@@ -1087,69 +1087,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `stryker-mutator/core` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 073: Boundary Mutant Analysis
+## Metric 073: Coverage Delta %
 
 - Metric ID: `073`
-- Metric Name: Boundary Mutant Analysis
-- Category: Mutation Testing / Mutation Score / Edge Case Detection
-- Tool / Strategy: stryker-mutator/core
-- Node.js Version: Node.js 20-26
-- TypeScript Source File: `src/services/taskScoringService.ts`
-- Module: `taskScoringService`
-- Class/function: `slaBand`
-- Configuration if applicable: `optional npx stryker (not a required runtime dep)`
-- Expected Behaviour: Assertions on P1-P4 bands give mutants a chance to be killed.
-- Test Coverage: `tests/unit/taskScoring.test.ts`
-- Expected Testable Evidence: tool `stryker-mutator/core` analyses the cited source/configuration and stores a genuine result in the Testable database.
-
-## Metric 074: Logic Error Sensitivity
-
-- Metric ID: `074`
-- Metric Name: Logic Error Sensitivity
-- Category: Mutation Testing / Mutation Score / Fault Detection Capability
-- Tool / Strategy: stryker-mutator/core
-- Node.js Version: Node.js 20-26
-- TypeScript Source File: `src/services/taskScoringService.ts`
-- Module: `taskScoringService`
-- Class/function: `slaBand`
-- Configuration if applicable: `optional npx stryker (not a required runtime dep)`
-- Expected Behaviour: Assertions on P1-P4 bands give mutants a chance to be killed.
-- Test Coverage: `tests/unit/taskScoring.test.ts`
-- Expected Testable Evidence: tool `stryker-mutator/core` analyses the cited source/configuration and stores a genuine result in the Testable database.
-
-## Metric 075: Test Rigor Assessment
-
-- Metric ID: `075`
-- Metric Name: Test Rigor Assessment
-- Category: Mutation Testing / Mutation Score / Test Coverage Quality Validation
-- Tool / Strategy: stryker-mutator/core
-- Node.js Version: Node.js 20-26
-- TypeScript Source File: `src/services/taskScoringService.ts`
-- Module: `taskScoringService`
-- Class/function: `slaBand`
-- Configuration if applicable: `optional npx stryker (not a required runtime dep)`
-- Expected Behaviour: Assertions on P1-P4 bands give mutants a chance to be killed.
-- Test Coverage: `tests/unit/taskScoring.test.ts`
-- Expected Testable Evidence: tool `stryker-mutator/core` analyses the cited source/configuration and stores a genuine result in the Testable database.
-
-## Metric 076: Logic Error Sensitivity
-
-- Metric ID: `076`
-- Metric Name: Logic Error Sensitivity
-- Category: Mutation Testing / Mutation Score / Fault Detection Capability
-- Tool / Strategy: stryker-mutator/core
-- Node.js Version: Node.js 20-26
-- TypeScript Source File: `src/services/taskScoringService.ts`
-- Module: `taskScoringService`
-- Class/function: `slaBand`
-- Configuration if applicable: `optional npx stryker (not a required runtime dep)`
-- Expected Behaviour: Assertions on P1-P4 bands give mutants a chance to be killed.
-- Test Coverage: `tests/unit/taskScoring.test.ts`
-- Expected Testable Evidence: tool `stryker-mutator/core` analyses the cited source/configuration and stores a genuine result in the Testable database.
-
-## Metric 077: Coverage Delta %
-
-- Metric ID: `077`
 - Metric Name: Coverage Delta %
 - Category: Test Regression/Coverage Analysis / Coverage Delta / Regression Testing Monitoring
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -1162,9 +1102,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 078: Discovery Power Assessment
+## Metric 074: Discovery Power Assessment
 
-- Metric ID: `078`
+- Metric ID: `074`
 - Metric Name: Discovery Power Assessment
 - Category: Test Regression/Coverage Analysis / Coverage Delta / Test Suite Effectiveness Tracking
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -1177,9 +1117,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 079: Deployment Readiness Guard
+## Metric 075: Deployment Readiness Guard
 
-- Metric ID: `079`
+- Metric ID: `075`
 - Metric Name: Deployment Readiness Guard
 - Category: Test Regression/Coverage Analysis / Coverage Delta / CI/CD Quality Gate Enforcement
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -1192,9 +1132,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 080: Ripple Effect Mapping
+## Metric 076: Ripple Effect Mapping
 
-- Metric ID: `080`
+- Metric ID: `076`
 - Metric Name: Ripple Effect Mapping
 - Category: Test Regression/Coverage Analysis / Coverage Delta / Change Impact Analysis
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -1207,9 +1147,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 081: Fresh Logic Proofing
+## Metric 077: Fresh Logic Proofing
 
-- Metric ID: `081`
+- Metric ID: `077`
 - Metric Name: Fresh Logic Proofing
 - Category: Test Regression/Coverage Analysis / Coverage Delta / New Code Testing Validation
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -1222,9 +1162,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 082: Structural Health Benchmarking
+## Metric 078: Structural Health Benchmarking
 
-- Metric ID: `082`
+- Metric ID: `078`
 - Metric Name: Structural Health Benchmarking
 - Category: Test Regression/Coverage Analysis / Coverage Delta / Quality Improvement Measurement
 - Tool / Strategy: vitest + @vitest/coverage-v8
@@ -1237,9 +1177,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/unit/taskScoring.test.ts`
 - Expected Testable Evidence: tool `vitest + @vitest/coverage-v8` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 083: All-Defs Coverage %
+## Metric 079: All-Defs Coverage %
 
-- Metric ID: `083`
+- Metric ID: `079`
 - Metric Name: All-Defs Coverage %
 - Category: Data Flow Testing / All Definition Coverage / Variable Definition Detection
 - Tool / Strategy: ts-morph
@@ -1252,9 +1192,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 084: Data Path Correlation
+## Metric 080: Data Path Correlation
 
-- Metric ID: `084`
+- Metric ID: `080`
 - Metric Name: Data Path Correlation
 - Category: Data Flow Testing / All Definition Coverage / Definition-Use Mapping
 - Tool / Strategy: ts-morph
@@ -1267,9 +1207,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 085: DU-Path Validation
+## Metric 081: DU-Path Validation
 
-- Metric ID: `085`
+- Metric ID: `081`
 - Metric Name: DU-Path Validation
 - Category: Data Flow Testing / All Definition Coverage / Coverage Measurement
 - Tool / Strategy: ts-morph
@@ -1282,9 +1222,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 086: Dead Data Identification
+## Metric 082: Dead Data Identification
 
-- Metric ID: `086`
+- Metric ID: `082`
 - Metric Name: Dead Data Identification
 - Category: Data Flow Testing / All Definition Coverage / Uncovered Definition Detection
 - Tool / Strategy: ts-morph
@@ -1297,9 +1237,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 087: Null and Boundary Flow Analysis
+## Metric 083: Null and Boundary Flow Analysis
 
-- Metric ID: `087`
+- Metric ID: `083`
 - Metric Name: Null and Boundary Flow Analysis
 - Category: Data Flow Testing / All Definition Coverage / Edge Case Handling
 - Tool / Strategy: ts-morph
@@ -1312,9 +1252,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 088: Audit Trail Verification
+## Metric 084: Audit Trail Verification
 
-- Metric ID: `088`
+- Metric ID: `084`
 - Metric Name: Audit Trail Verification
 - Category: Data Flow Testing / All Definition Coverage / Reporting Validation
 - Tool / Strategy: ts-morph
@@ -1327,9 +1267,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 089: Data Processing Validation
+## Metric 085: Data Processing Validation
 
-- Metric ID: `089`
+- Metric ID: `085`
 - Metric Name: Data Processing Validation
 - Category: Data Flow Testing / All Uses Coverage / Computational Use Detection (C-Use)
 - Tool / Strategy: ts-morph
@@ -1342,9 +1282,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 090: Logic Influence Assessment
+## Metric 086: Logic Influence Assessment
 
-- Metric ID: `090`
+- Metric ID: `086`
 - Metric Name: Logic Influence Assessment
 - Category: Data Flow Testing / All Uses Coverage / Predicate Use Detection (P-Use)
 - Tool / Strategy: ts-morph
@@ -1357,9 +1297,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 091: Path Correlation Mapping
+## Metric 087: Path Correlation Mapping
 
-- Metric ID: `091`
+- Metric ID: `087`
 - Metric Name: Path Correlation Mapping
 - Category: Data Flow Testing / All Uses Coverage / Definition-Use Pair Identification
 - Tool / Strategy: ts-morph
@@ -1372,9 +1312,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 092: Comprehensive Data Proofing
+## Metric 088: Comprehensive Data Proofing
 
-- Metric ID: `092`
+- Metric ID: `088`
 - Metric Name: Comprehensive Data Proofing
 - Category: Data Flow Testing / All Uses Coverage / All-Uses Coverage Verification
 - Tool / Strategy: ts-morph
@@ -1387,9 +1327,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 093: Data Flow Gap Analysis
+## Metric 089: Data Flow Gap Analysis
 
-- Metric ID: `093`
+- Metric ID: `089`
 - Metric Name: Data Flow Gap Analysis
 - Category: Data Flow Testing / All Uses Coverage / Partial Uses Coverage Detection
 - Tool / Strategy: ts-morph
@@ -1402,9 +1342,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 094: Ambiguity Resolution
+## Metric 090: Ambiguity Resolution
 
-- Metric ID: `094`
+- Metric ID: `090`
 - Metric Name: Ambiguity Resolution
 - Category: Data Flow Testing / All Uses Coverage / Multiple Definitions Handling
 - Tool / Strategy: ts-morph
@@ -1417,9 +1357,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 095: Inter-procedural Tracking
+## Metric 091: Inter-procedural Tracking
 
-- Metric ID: `095`
+- Metric ID: `091`
 - Metric Name: Inter-procedural Tracking
 - Category: Data Flow Testing / All Uses Coverage / Cross-Function Use Detection
 - Tool / Strategy: ts-morph
@@ -1432,9 +1372,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 096: Ghost Use Identification
+## Metric 092: Ghost Use Identification
 
-- Metric ID: `096`
+- Metric ID: `092`
 - Metric Name: Ghost Use Identification
 - Category: Data Flow Testing / All Uses Coverage / Unreachable Use Detection
 - Tool / Strategy: ts-morph
@@ -1447,9 +1387,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 097: Data Integrity Audit
+## Metric 093: Data Integrity Audit
 
-- Metric ID: `097`
+- Metric ID: `093`
 - Metric Name: Data Integrity Audit
 - Category: Data Flow Testing / All Uses Coverage / Coverage Reporting Validation
 - Tool / Strategy: ts-morph
@@ -1462,9 +1402,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 098: All-Uses Coverage %
+## Metric 094: All-Uses Coverage %
 
-- Metric ID: `098`
+- Metric ID: `094`
 - Metric Name: All-Uses Coverage %
 - Category: Data Flow Testing / All Uses Coverage / Variable Use Detection
 - Tool / Strategy: ts-morph
@@ -1477,9 +1417,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `tests/integration/projectPersistence.test.ts`
 - Expected Testable Evidence: tool `ts-morph` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 099: Code Churn Score
+## Metric 095: Code Churn Score
 
-- Metric ID: `099`
+- Metric ID: `095`
 - Metric Name: Code Churn Score
 - Category: Development Process Analysis / Code Churn / Risk-Based Testing Prioritization
 - Tool / Strategy: pydriller
@@ -1492,9 +1432,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `scripts/git_churn.py`
 - Expected Testable Evidence: tool `pydriller` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 100: Impact-Driven Verification
+## Metric 096: Impact-Driven Verification
 
-- Metric ID: `100`
+- Metric ID: `096`
 - Metric Name: Impact-Driven Verification
 - Category: Development Process Analysis / Code Churn / Regression Testing Focus
 - Tool / Strategy: pydriller
@@ -1507,9 +1447,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `scripts/git_churn.py`
 - Expected Testable Evidence: tool `pydriller` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 101: Fault Probability Modeling
+## Metric 097: Fault Probability Modeling
 
-- Metric ID: `101`
+- Metric ID: `097`
 - Metric Name: Fault Probability Modeling
 - Category: Development Process Analysis / Code Churn / Defect Prediction
 - Tool / Strategy: pydriller
@@ -1522,9 +1462,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `scripts/git_churn.py`
 - Expected Testable Evidence: tool `pydriller` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 102: Validation Suite Updates
+## Metric 098: Validation Suite Updates
 
-- Metric ID: `102`
+- Metric ID: `098`
 - Metric Name: Validation Suite Updates
 - Category: Development Process Analysis / Code Churn / Test Case Maintenance Identification
 - Tool / Strategy: pydriller
@@ -1537,9 +1477,9 @@ Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuin
 - Test Coverage: `scripts/git_churn.py`
 - Expected Testable Evidence: tool `pydriller` analyses the cited source/configuration and stores a genuine result in the Testable database.
 
-## Metric 103: Side Effect Mapping
+## Metric 099: Side Effect Mapping
 
-- Metric ID: `103`
+- Metric ID: `099`
 - Metric Name: Side Effect Mapping
 - Category: Development Process Analysis / Code Churn / Change Impact Analysis
 - Tool / Strategy: pydriller

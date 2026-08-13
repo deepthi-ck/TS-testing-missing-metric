@@ -1,17 +1,17 @@
-# TS-Testing
+# TS-testing-missing-metric
 
-Task / project management service (TypeScript, Node.js, native `http`, CommonJS emit, in-memory store, Vitest, ESLint) built to validate Testable’s **TypeScript** language support, the **103 white-box metrics** in `Testable_Strategy_Metrics_Mapping_v0.2.xlsx`, the nine TypeScript / Node.js rows in `Testable_Language_Version_Matrix_Verbatim_Fixed.xlsx`, and Confidence Engine categories after a genuine Testable run.
+Task / project management service (TypeScript, Node.js, native `http`, CommonJS emit, in-memory store, Vitest, ESLint) built to validate Testable’s **TypeScript** language support, the white-box metrics (103 minus Trust Integrity Verification, Community Vitality Tracking, Mitigation Effort Ranking, and Real-Time Alerting) in `Testable_Strategy_Metrics_Mapping_v0.2.xlsx`, the nine TypeScript / Node.js rows in `Testable_Language_Version_Matrix_Verbatim_Fixed.xlsx`, and Confidence Engine categories after a genuine Testable run.
 
-GitHub: [https://github.com/deepthi-ck/TS-Testing](https://github.com/deepthi-ck/TS-Testing)
+GitHub: [https://github.com/deepthi-ck/TS-testing-missing-metric](https://github.com/deepthi-ck/TS-testing-missing-metric)
 
-Repository and application identity: **TS-Testing**.
+Repository and application identity: **TS-testing-missing-metric**. Application code is unchanged from TS-Testing except for this metric-catalog omission.
 
 This is a real application (users, projects, tasks, HTTP Basic, RBAC, reporting helpers, background notification queue). It is not a folder of metric-name stubs. Confidence Scores are **not** hard-coded. PASS/FAIL is decided only by Testable after you connect this repository.
 
 ## Architecture
 
 ```
-TS-Testing/
+TS-testing-missing-metric/
 ├── package.json / package-lock.json / tsconfig.json / tsconfig.build.json / .nvmrc
 ├── src/
 │   ├── app.ts / server.ts
@@ -89,7 +89,7 @@ npm start
 
 Demo password is never committed. Optional local seed uses empty `TS_TESTING_DEMO_PASSWORD`. `.env` is gitignored.
 
-## 103 metrics and tools
+## 99 metrics and tools
 
 - Metrics: [docs/metric-coverage.md](docs/metric-coverage.md)
 - Tools: [docs/tool-coverage.md](docs/tool-coverage.md)
@@ -130,7 +130,7 @@ See [docs/confidence-engine-coverage.md](docs/confidence-engine-coverage.md).
 
 See [docs/testable-execution.md](docs/testable-execution.md).
 
-1. Connect [https://github.com/deepthi-ck/TS-Testing](https://github.com/deepthi-ck/TS-Testing) in Testable.
+1. Connect [https://github.com/deepthi-ck/TS-testing-missing-metric](https://github.com/deepthi-ck/TS-testing-missing-metric) in Testable.
 2. Select TypeScript and run the pipeline.
 3. Inspect [https://staging-frontend.testable.cloud/confidence-engine](https://staging-frontend.testable.cloud/confidence-engine).
 

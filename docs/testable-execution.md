@@ -3,7 +3,7 @@
 ```text
 GitHub Repository
         ↓
-https://github.com/deepthi-ck/TS-Testing
+https://github.com/deepthi-ck/TS-testing-missing-metric
         ↓
 Connect Repository in Testable
         ↓
@@ -18,7 +18,7 @@ vitest + @vitest/coverage-v8, ts-morph, stryker-mutator/core, pydriller,
 knip, dependency-cruiser, eslint + eslint-plugin-sonarjs, SCA scanners,
 Checkov, Gitleaks)
         ↓
-103 Metric Analysis
+99 Metric Analysis (White Box mapping; 4 SCA metrics omitted)
         ↓
 Performance Analysis
         ↓
